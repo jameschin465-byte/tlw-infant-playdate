@@ -1,0 +1,16 @@
+# Developer infrastructure — do not push to GitHub
+.claude/
+.claude-flow/
+.swarm/
+.mcp.json
+CLAUDE.md
+ruvector.db
+
+# PDFs — too large for web hosting
+*.pdf
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
